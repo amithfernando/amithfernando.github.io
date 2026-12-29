@@ -314,15 +314,6 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .chat-input { display: flex; justify-content: space-between; align-items: center; margin-top: 0.25rem; padding: 0.35rem 0.4rem 0.35rem 0.75rem; border: 1px solid var(--border); border-radius: 999px; font-size: 0.75rem; color: var(--muted); }
 .chat-send { background: var(--accent); color: var(--accent-contrast); padding: 0.2rem 0.65rem; border-radius: 999px; font-weight: 600; }
 
-/* Professional projects */
-.prof-projects { margin-top: clamp(3rem, 6vw, 4.5rem); }
-.prof-list { list-style: none; border-top: 1px solid var(--border); }
-.prof-list li { display: grid; gap: 0.3rem 2rem; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
-.prof-period { margin: 0; font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
-.prof-list h4 { font-size: 1.05rem; font-weight: 600; }
-.prof-list p { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.975rem; }
-.prof-tech { font-family: var(--font-mono); font-size: 0.82rem !important; color: var(--accent) !important; }
-
 /* Writing */
 .articles { list-style: none; border-top: 1px solid var(--border); margin-bottom: 1.75rem; }
 .articles li { border-bottom: 1px solid var(--border); }
@@ -355,7 +346,6 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
   .articles time { grid-column: 1; grid-row: 1; padding-top: 0.15rem; }
   .article-title { grid-column: 2; grid-row: 1; }
   .articles .icon { grid-column: 3; grid-row: 1; }
-  .prof-list li { grid-template-columns: 170px 1fr; }
 }
 @media (min-width: 760px) {
   .project-grid { grid-template-columns: 1fr 1fr; }
