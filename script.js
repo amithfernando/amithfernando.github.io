@@ -1,10 +1,9 @@
 (() => {
   const root = document.documentElement;
   const toggle = document.querySelector(".theme-toggle");
-  const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
-
+  // Dark is the default regardless of the system preference.
   const effectiveTheme = () =>
-    root.getAttribute("data-theme") || (darkQuery.matches ? "dark" : "light");
+    root.getAttribute("data-theme") === "light" ? "light" : "dark";
 
   const syncToggle = () => {
     if (!toggle) return;
@@ -19,7 +18,6 @@
     try { localStorage.setItem("theme", next); } catch (e) {}
     syncToggle();
   });
-  darkQuery.addEventListener?.("change", syncToggle);
   syncToggle();
 
   // Reveal on scroll (skipped when the user prefers reduced motion).

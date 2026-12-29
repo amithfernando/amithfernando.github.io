@@ -7,8 +7,7 @@
   <meta name="description" content="Amith Fernando is a Senior Java Lead Developer in Vienna, building resilient Java backends, cloud-native systems and AI-powered tools, and maintaining open-source projects such as QR Seat Reservation.">
   <link rel="canonical" href="https://amithfernando.me/">
   <meta name="author" content="Amith Fernando">
-  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1217" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b1120">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Amith Fernando">
@@ -35,12 +34,11 @@
   <link rel="preload" href="assets/fonts/fraunces-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script>
-    // Apply a saved theme before first paint to avoid a flash.
+    // Dark by default; only a saved "light" choice switches. Runs before first paint to avoid a flash.
     (function () {
-      try {
-        var t = localStorage.getItem("theme");
-        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
-      } catch (e) {}
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
       document.documentElement.classList.add("js");
     })();
   </script>
@@ -79,7 +77,7 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle colour theme">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Toggle colour theme">
         <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
         <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
@@ -119,7 +117,7 @@
               <img src="profile.jpeg" width="400" height="400" alt="Portrait of Amith Fernando" fetchpriority="high">
             </picture>
           </div>
-          <p class="portrait-caption"><span>Currently at</span> Raiffeisen Bank<br>International AG</p>
+          <p class="portrait-caption"><span>Currently at</span> Raiffeisen Bank<br>International AG<br><span class="portrait-location">Vienna, Austria</span></p>
         </div>
       </div>
     </section>
@@ -334,12 +332,12 @@ target/forge/k8s.yaml</code></pre>
               <div><h4>Springboard</h4><p>Springboard AI Platform-as-a-Service solution helps organizations make data-driven decisions quickly and easily with real-time insights and a suite of plug-and-play AI Apps.</p></div>
             </li>
             <li>
-              <p class="prof-period">Apr 2016 – Mar 2017</p>
-              <div><h4>Pan Asia Bank – Internet Banking System</h4></div>
-            </li>
-            <li>
               <p class="prof-period">Nov 2017 – Jan 2018</p>
               <div><h4>Ada Derana News Bot</h4><p>Facebook Messenger chat bot for the Ada Derana news website, with an admin module for intents, chat history and bot analytics.</p><p class="prof-tech">Python 3 · TensorFlow · Spring Boot · JSF · MongoDB</p></div>
+            </li>
+            <li>
+              <p class="prof-period">Apr 2016 – Mar 2017</p>
+              <div><h4>Pan Asia Bank – Internet Banking System</h4></div>
             </li>
             <li>
               <p class="prof-period" aria-hidden="true"></p>
