@@ -265,18 +265,6 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .cert-name { font-weight: 550; }
 .cert-meta { font-size: 0.875rem; color: var(--muted); }
 
-.recommendations { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
-.quote-grid { display: grid; gap: 1rem; }
-.quote { margin: 0; padding: 1.5rem 1.6rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); position: relative; }
-.quote::before {
-  content: "\201C"; position: absolute; top: 0.4rem; right: 1.2rem;
-  font-family: var(--font-serif); font-size: 4rem; line-height: 1; color: var(--accent); opacity: 0.25;
-}
-.quote blockquote { margin: 0 0 1.1rem; }
-.quote blockquote p { margin: 0; font-family: var(--font-serif); font-variation-settings: "opsz" 30; font-size: 1.12rem; line-height: 1.5; }
-.quote figcaption { display: flex; flex-direction: column; font-size: 0.9rem; }
-.quote figcaption span { color: var(--muted); }
-
 /* Projects */
 .project {
   display: flex; flex-direction: column; overflow: hidden;
@@ -368,7 +356,6 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
   .article-title { grid-column: 2; grid-row: 1; }
   .articles .icon { grid-column: 3; grid-row: 1; }
   .prof-list li { grid-template-columns: 170px 1fr; }
-  .quote-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 760px) {
   .project-grid { grid-template-columns: 1fr 1fr; }
