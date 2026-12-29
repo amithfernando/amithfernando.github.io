@@ -1,97 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amith Fernando</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amith Fernando · Senior Java Lead Developer</title>
+  <meta name="description" content="Amith Fernando is a Senior Java Lead Developer in Vienna, building resilient Java backends, cloud-native systems and AI-powered tools, and maintaining open-source projects such as QR Seat Reservation.">
+  <link rel="canonical" href="https://amithfernando.me/">
+  <meta name="author" content="Amith Fernando">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1217" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amith Fernando">
+  <meta property="og:title" content="Amith Fernando · Senior Java Lead Developer">
+  <meta property="og:description" content="Resilient Java backends, cloud-native systems and AI-powered tools. Open-source projects, professional experience and writing.">
+  <meta property="og:url" content="https://amithfernando.me/">
+  <meta property="og:image" content="https://amithfernando.me/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Amith Fernando, Senior Java Lead Developer: Java, Spring Boot, cloud-native and AI">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amith Fernando · Senior Java Lead Developer">
+  <meta name="twitter:description" content="Resilient Java backends, cloud-native systems and AI-powered tools. Open-source projects, professional experience and writing.">
+  <meta name="twitter:image" content="https://amithfernando.me/assets/img/og-image.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/geist-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Amith Fernando",
+    "url": "https://amithfernando.me/",
+    "image": "https://amithfernando.me/profile.jpeg",
+    "jobTitle": "Senior Java Lead Developer",
+    "worksFor": { "@type": "Organization", "name": "Raiffeisen Bank International AG" },
+    "sameAs": [
+      "https://github.com/amithfernando",
+      "https://www.linkedin.com/in/amith-fernando-370157ab",
+      "https://medium.com/@amith.fernando"
+    ]
+  }
+  </script>
 </head>
 <body>
-    <nav class="navbar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Amith Fernando, back to top">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span class="brand-name">Amith Fernando</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-    </nav>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle colour theme">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <img src="profile.jpeg" alt="Profile Picture" class="profile-img">
-            <h1>Hi, I'm <span class="highlight">Amith Fernando</span></h1>
-            <p>Senior Java Developer | AI Enthusiast | Microservices & Cloud Solutions</p>
-            <a href="#contact" class="btn">Get in Touch</a>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Senior Java Lead Developer · Vienna</p>
+          <h1 id="hero-title">I build resilient Java backends and <em class="nowrap">AI-powered</em> tools.</h1>
+          <p class="hero-lead">I'm Amith Fernando, a software engineer with 12+ years in Java. I design Spring Boot microservices, ship them on Docker and Kubernetes, and build open-source applications with Vaadin and Spring AI.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="social" aria-label="Profiles">
+            <li><a href="https://github.com/amithfernando" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/></svg>
+              GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/amith-fernando-370157ab" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn</a></li>
+            <li><a href="https://medium.com/@amith.fernando" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42s-3.39-2.88-3.39-6.42 1.52-6.42 3.39-6.42S20.96 8.46 20.96 12zM24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z"/></svg>
+              Medium</a></li>
+          </ul>
         </div>
+        <div class="hero-portrait">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="assets/img/profile.webp" type="image/webp">
+              <img src="profile.jpeg" width="400" height="400" alt="Portrait of Amith Fernando" fetchpriority="high">
+            </picture>
+          </div>
+          <p class="portrait-caption"><span>Currently at</span> Raiffeisen Bank<br>International AG</p>
+        </div>
+      </div>
     </section>
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>Experienced Software Developer with 12 years of expertise in Java and end-to-end software development. Skilled in leading multiple projects from concept to deployment, ensuring high-quality and scalable solutions. Strong background in cloud-native technologies, including Docker and Kubernetes, enabling seamless containerization and orchestration. Passionate about designing efficient, resilient, and high-performance applications. Always eager to learn and implement the latest advancements in software development.</p>
-            <div class="skills">
-                <span class="skill-tag">Java</span>
-                <span class="skill-tag">Spring Boot</span>
-                <span class="skill-tag">Microservices</span>
-                <span class="skill-tag">SQL/NoSQL</span>
-                <span class="skill-tag">Docker & K8s</span>
-                <span class="skill-tag">Kafka</span>
+    <!-- About -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">About</p>
+          <h2 id="about-title">Engineering for the long term</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>Experienced software developer with 12 years of expertise in Java and end-to-end software development. I have led multiple projects from concept to deployment, with a focus on high-quality, scalable solutions.</p>
+            <p>My background includes cloud-native technologies such as Docker and Kubernetes for containerization and orchestration. I care about the long-term implications of architectural decisions, and I enjoy designing efficient, resilient, high-performance applications and keeping up with the latest advances in software development, particularly AI.</p>
+          </div>
+          <div class="skills reveal">
+            <div class="skill-group">
+              <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13l-2 2 2 2M12 17h4"/></svg>Backend</h3>
+              <ul class="tags">
+                <li>Java</li><li>Spring Boot</li><li>Microservices</li><li>REST APIs</li><li>Vaadin Flow</li><li>WebSockets</li><li>SQL / NoSQL</li><li>Kafka</li><li>Maven</li><li>Gradle</li>
+              </ul>
             </div>
+            <div class="skill-group">
+              <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Cloud &amp; DevOps</h3>
+              <ul class="tags">
+                <li>Docker</li><li>Kubernetes</li><li>Helm</li><li>Cloud-native architecture</li><li>Git</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>AI</h3>
+              <ul class="tags">
+                <li>Spring AI</li><li>Ollama &amp; local LLMs</li><li>Model Context Protocol</li><li>Agentic AI</li>
+              </ul>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section id="projects" class="section bg-light">
-        <div class="container">
-            <h2>Open Source Projects</h2>
-            <div class="project-grid">
-              <div class="project-card">
-                <div class="project-info">
-                  <h3>Forge - Maven Plugin</h3>
-                  <p>Forge is a custom Maven plugin for Java projects that helps generate development and deployment artifacts automatically, improving productivity and standardizing outputs across services.</p>
-                  <a href="https://github.com/amithfernando/forge" target="_blank" class="btn-small">View Code</a>
-                </div>
-              </div>
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>QR Seat Reservation</h3>
-                        <p>A Vaadin Flow + Spring Boot app for managing event seating: tables, reservations, ticket generation, and QR code check-ins. It includes role-based access, an admin-only User Management view, and a clean, user-friendly UI.</p>
-                        <a href="https://github.com/amithfernando/qr-seat-reservation" target="_blank" class="btn-small">View Code</a>
-                    </div>
-                </div>
-              <div class="project-card">
-                <div class="project-info">
-                  <h3>RakshaMap</h3>
-                  <p>RakshaMap is a Jakarta EE and Spring Boot-based web application designed for disaster response coordination. It provides a real-time map interface to track incidents and manage rescue resources.</p>
-                  <a href="https://github.com/amithfernando/rakshamap" target="_blank" class="btn-small">View Code</a>
-                </div>
-              </div>
-              <div class="project-card">
-                <div class="project-info">
-                  <h3>Ollama Chatbot</h3>
-                  <p>Simple chat application which can integrate with Ollama</p>
-                  <a href="https://github.com/amithfernando/ollama-chatbot" target="_blank" class="btn-small">View Code</a>
-                </div>
+    <!-- Experience -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Experience</p>
+          <h2 id="experience-title">Where I've worked and studied</h2>
+        </div>
+        <div class="experience-grid">
+          <ol class="timeline reveal">
+            <li class="timeline-item is-current">
+              <p class="timeline-meta">Current</p>
+              <h3>Senior Java Lead Developer</h3>
+              <p class="timeline-org">Raiffeisen Bank International AG</p>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-meta">Earlier role</p>
+              <h3>Senior Software Engineer</h3>
+              <p class="timeline-org">Hutchison Drei Austria</p>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-meta">Earlier role</p>
+              <h3>Trabeya</h3>
+              <p class="timeline-note">Led and mentored a young team, building up software engineering and DevOps capacities.</p>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-meta">Education</p>
+              <h3>University of Colombo School of Computing</h3>
+            </li>
+          </ol>
+
+          <div class="experience-side">
+            <div class="reveal">
+              <h3 class="subhead">Certifications</h3>
+              <ul class="certs">
+                <li><span class="cert-name">AI Fluency: Framework &amp; Foundations</span><span class="cert-meta">Anthropic · Mar 2026</span></li>
+                <li><span class="cert-name">Introduction to Model Context Protocol</span><span class="cert-meta">Anthropic · Mar 2026</span></li>
+                <li><span class="cert-name">Professional Certificate of Java Technology</span><span class="cert-meta">Institute of Java &amp; Technological Studies</span></li>
+                <li><span class="cert-name">Sun Certified Java Programmer</span><span class="cert-meta">Oracle</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="recommendations reveal">
+          <h3 class="subhead">Recommendations</h3>
+          <div class="quote-grid">
+            <figure class="quote">
+              <blockquote><p>“What stood out from day one was his unwavering commitment - when Amith took ownership of a project, you could be certain it would be seen through with dedication and quality.”</p></blockquote>
+              <figcaption><strong>Samuel Ferraz-Leite</strong><span>Worked with Amith at Hutchison Drei Austria</span></figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote><p>“Amith led and mentored a young team, building up software engineering and DevOps capacities at the organisation which were instrumental in taking data engineering, business intelligence and machine learning solutions to production.”</p></blockquote>
+              <figcaption><strong>Yasiru Ratnayake</strong><span>Worked with Amith at Trabeya</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Open source</p>
+          <h2 id="projects-title">Projects I've built in the open</h2>
+          <p class="section-lead">Side projects where I explore full-stack Java, real-time UIs, developer tooling and AI.</p>
+        </div>
+
+        <!-- Featured -->
+        <article class="project project-featured reveal">
+          <a class="project-media" href="https://github.com/amithfernando/qr-seat-reservation" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="assets/img/qr-seat-reservation-floor-layout.webp" width="1280" height="752" loading="lazy" decoding="async" alt="QR Seat Reservation v2.0.0 floor layout editor showing a stage, tables and colour-coded seats for a demo event">
+          </a>
+          <div class="project-body">
+            <p class="project-label"><span class="badge">Featured</span> Release v2.0.0</p>
+            <h3>QR Seat Reservation</h3>
+            <dl class="case">
+              <div><dt>Problem</dt><dd>Community event organisers need to manage tables, reservations and tickets, then check guests in quickly at the door.</dd></div>
+              <div><dt>Approach</dt><dd>A Vaadin Flow and Spring Boot app with role-based access for admins and entrance staff. v2.0.0 adds multi-event support, a visual floor layout editor, QR tickets laid out in a drag-and-drop editor, and a mobile-first check-in screen with a live camera scanner.</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Stack">
+              <li>Java 25</li><li>Spring Boot 3.5</li><li>Vaadin Flow 24</li><li>Spring Security</li><li>MySQL</li><li>Docker</li>
+            </ul>
+            <div class="project-links">
+              <a class="link-arrow" href="https://github.com/amithfernando/qr-seat-reservation" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              <a class="link-arrow" href="https://github.com/amithfernando/qr-seat-reservation/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">Release notes <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project reveal">
+            <div class="project-media placeholder placeholder-code" aria-hidden="true">
+              <pre><code><span class="c-com"># Generate docs and deployment files</span>
+mvn forge:analyze
+mvn forge:docker
+mvn forge:k8s
+
+<span class="c-com"># Output</span>
+target/forge/sequences/*.puml
+Dockerfile
+target/forge/k8s.yaml</code></pre>
+            </div>
+            <div class="project-body">
+              <h3>Forge <span class="h3-sub">Maven Plugin</span></h3>
+              <dl class="case">
+                <div><dt>Problem</dt><dd>Preparing documentation and deployment files for Java services is repetitive and easy to get inconsistent.</dd></div>
+                <div><dt>Approach</dt><dd>A Maven plugin that scans Spring <code>@Service</code> classes with JavaParser to generate PlantUML sequence diagrams, creates Dockerfiles from templates, and reads application configuration to generate Kubernetes Deployment, Service and ConfigMap manifests.</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Stack"><li>Java</li><li>Maven Plugin API</li><li>JavaParser</li><li>PlantUML</li><li>Docker</li><li>Kubernetes</li></ul>
+              <div class="project-links"><a class="link-arrow" href="https://github.com/amithfernando/forge" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media">
+              <img src="assets/img/rakshamap-map.webp" width="1200" height="753" loading="lazy" decoding="async" alt="RakshaMap map view with incident and rescue resource markers and a details panel">
+            </div>
+            <div class="project-body">
+              <h3>RakshaMap</h3>
+              <dl class="case">
+                <div><dt>Problem</dt><dd>Disaster response needs a shared, real-time picture of incidents and the rescue resources available.</dd></div>
+                <div><dt>Approach</dt><dd>A Vaadin and Spring Boot application with an interactive Leaflet map for reporting and tracking incidents, assigning rescue resources and reviewing activity history. Deployed with Docker or a Helm chart, with Prometheus and Grafana monitoring.</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Stack"><li>Java 17</li><li>Spring Boot 3.5</li><li>Vaadin 24</li><li>Leaflet</li><li>MySQL</li><li>Helm</li><li>Kubernetes</li></ul>
+              <div class="project-links"><a class="link-arrow" href="https://github.com/amithfernando/rakshamap" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media">
+              <img src="assets/img/tic-tac-toe-gameplay.webp" width="1200" height="706" loading="lazy" decoding="async" alt="Multiplayer Tic Tac Toe game shown side by side in two browser windows">
+            </div>
+            <div class="project-body">
+              <h3>Multiplayer Tic-Tac-Toe</h3>
+              <dl class="case">
+                <div><dt>Problem</dt><dd>Two players want to play a quick game together from different browsers without installing anything.</dd></div>
+                <div><dt>Approach</dt><dd>A real-time multiplayer game where players share a unique game link. Game state is kept on the server and pushed to both players over WebSockets.</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Stack"><li>Java 22</li><li>Spring Boot 3.5</li><li>Vaadin Flow 24</li><li>WebSockets</li></ul>
+              <div class="project-links"><a class="link-arrow" href="https://github.com/amithfernando/tic-tac-toe" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media placeholder placeholder-chat" aria-hidden="true">
+              <div class="chat">
+                <div class="chat-title"><span class="dot"></span>Ollama · local model</div>
+                <div class="bubble bubble-user">Explain dependency injection in Spring.</div>
+                <div class="bubble bubble-bot">Spring creates the objects your classes need and passes them in, usually through the constructor…</div>
+                <div class="chat-input"><span>Message</span><span class="chat-send">Send</span></div>
               </div>
             </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class="social-links">
-                <a href="https://github.com/amithfernando" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/amith-fernando-370157ab" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                <a href="https://medium.com/@amith.fernando" target="_blank" rel="noopener noreferrer"><i class="fab fa-medium"></i></a>
+            <div class="project-body">
+              <h3>Ollama Chatbot</h3>
+              <dl class="case">
+                <div><dt>Problem</dt><dd>Experimenting with chat assistants that run on local models instead of hosted APIs.</dd></div>
+                <div><dt>Approach</dt><dd>A simple chat application that integrates with Ollama through the Spring AI framework.</dd></div>
+              </dl>
+              <ul class="tags" aria-label="Stack"><li>Spring AI</li><li>Ollama</li><li>TypeScript</li></ul>
+              <div class="project-links"><a class="link-arrow" href="https://github.com/amithfernando/ollama-chatbot" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
             </div>
+          </article>
         </div>
+
+        <!-- Professional projects -->
+        <div class="prof-projects reveal">
+          <h3 class="subhead">Selected professional projects</h3>
+          <ul class="prof-list">
+            <li>
+              <p class="prof-period">Nov 2019 – Jan 2022</p>
+              <div><h4>Springboard</h4><p>Springboard AI Platform-as-a-Service solution helps organizations make data-driven decisions quickly and easily with real-time insights and a suite of plug-and-play AI Apps.</p></div>
+            </li>
+            <li>
+              <p class="prof-period">Apr 2016 – Mar 2017</p>
+              <div><h4>Pan Asia Bank – Internet Banking System</h4></div>
+            </li>
+            <li>
+              <p class="prof-period">Nov 2017 – Jan 2018</p>
+              <div><h4>Ada Derana News Bot</h4><p>Facebook Messenger chat bot for the Ada Derana news website, with an admin module for intents, chat history and bot analytics.</p><p class="prof-tech">Python 3 · TensorFlow · Spring Boot · JSF · MongoDB</p></div>
+            </li>
+            <li>
+              <p class="prof-period" aria-hidden="true"></p>
+              <div><h4>Data Migration Tool for Seylan Internet Banking</h4><p>Migrated user data from the existing to the new internet banking system and generated 20 migration reports.</p><p class="prof-tech">Java · JasperReports · Maven</p></div>
+            </li>
+            <li>
+              <p class="prof-period" aria-hidden="true"></p>
+              <div><h4>Audit Module for Seylan and Cargills Internet Banking</h4><p>Tracked the actions of customers and admin users using database triggers.</p></div>
+            </li>
+            <li>
+              <p class="prof-period">May 2013 – Aug 2013</p>
+              <div><h4>Attendance System for Central Environmental Authority Sri Lanka</h4><p>Biometric attendance system built with J2EE.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Amith Fernando</p>
-    </footer>
+    <!-- Writing -->
+    <section id="writing" class="section section-alt" aria-labelledby="writing-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Writing</p>
+          <h2 id="writing-title">Articles on Medium</h2>
+        </div>
+        <ul class="articles reveal">
+          <li><a href="https://medium.com/@amith.fernando/i-built-a-maven-plugin-to-automate-my-dev-workflow-with-help-from-ai-3915c5b3c7c1" target="_blank" rel="noopener noreferrer">
+            <time datetime="2026-03-17">17 Mar 2026</time>
+            <span class="article-title">I Built a Maven Plugin to Automate My Dev Workflow (With Help from AI)</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+          <li><a href="https://medium.com/@amith.fernando/rakshamap-building-an-open-source-rescue-management-mvp-after-the-november-2025-floods-in-sri-4c8bd6c5e5db" target="_blank" rel="noopener noreferrer">
+            <time datetime="2026-01-08">8 Jan 2026</time>
+            <span class="article-title">RakshaMap: Building an Open-Source Rescue Management MVP After the November 2025 Floods in Sri Lanka</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+          <li><a href="https://medium.com/@amith.fernando/building-a-real-time-multiplayer-tic-tac-toe-game-with-java-spring-boot-and-vaadin-8676525bf26f" target="_blank" rel="noopener noreferrer">
+            <time datetime="2025-10-08">8 Oct 2025</time>
+            <span class="article-title">Building a Real-Time Multiplayer Tic Tac Toe Game with Java, Spring Boot, and Vaadin</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+          <li><a href="https://medium.com/@amith.fernando/making-sri-lankan-events-in-vienna-smarter-with-qr-seat-reservation-8e759fd1c0fd" target="_blank" rel="noopener noreferrer">
+            <time datetime="2025-09-15">15 Sep 2025</time>
+            <span class="article-title">Making Sri Lankan Events in Vienna Smarter with QR Seat Reservation</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+        </ul>
+        <p class="reveal"><a class="link-arrow" href="https://medium.com/@amith.fernando" target="_blank" rel="noopener noreferrer">All articles on Medium <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container contact reveal">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Let's connect</h2>
+        <p class="section-lead">Find my open-source work on GitHub, connect on LinkedIn, or read my articles on Medium.</p>
+        <ul class="social social-lg">
+          <li><a class="btn btn-ghost" href="https://github.com/amithfernando" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/></svg>
+            GitHub</a></li>
+          <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/amith-fernando-370157ab" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn</a></li>
+          <li><a class="btn btn-ghost" href="https://medium.com/@amith.fernando" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42s-3.39-2.88-3.39-6.42 1.52-6.42 3.39-6.42S20.96 8.46 20.96 12zM24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z"/></svg>
+            Medium</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Amith Fernando</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
